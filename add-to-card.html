@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="add-to-card.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- header html start  -->
+    <header>
+        <div class="container">
+            <div class="header">
+                <h1 class="icon">exclusive</h1>
+                <nav>
+                    <ul class="items">
+                        <a href="./index.html">home</a>
+                        <a>contact</a>
+                        <a>about</a>
+                        <a href="./sign-up.html">sign up</a>
+                    </ul>
+                </nav>
+                <div class="right-nav">
+                    <div class="input-div">
+                        <input type="text" placeholder="What are you looking for?">
+                        <!-- Search -->
+                        <img width="100%" height="100%" src="https://img.icons8.com/ios-glyphs/30/search--v1.png"
+                            alt="search--v1" />
+                    </div>
+                    <!-- Heart -->
+                    <img width="100%" height="100%" src="https://img.icons8.com/windows/32/like--v1.png" alt="like--v1"
+                        onclick="window.location.href='./page4.html'" />
+                    <!-- Cart -->
+                    <img width="100%" height="100%" src="https://img.icons8.com/sf-regular/48/shopping-cart.png"
+                        alt="shopping-cart" />
+
+                    <i class="fa-solid fa-user" id="user-icon"></i>
+
+
+                </div>
+                <div class="menu"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/menu--v3.png"
+                        alt="menu--v3" />
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header html end -->
+
+    <section class="add-to-card">
+        <div class="container">
+            <div class="content">
+                <p class="container">home <span>/Cart</span></p>
+                <div class="cart">
+                    <div class="row flex" id="row1">
+                        <div class="row-items">product</div>
+                        <div class="row-items">Price</div>
+                        <div class="row-items">Quantity</div>
+                        <div class="row-items">Subtital</div>
+                    </div>
+                    <div class="row flex">
+                        <div class="monitor-div flex row-items">
+                            <div class="img-container ">
+                                <img src="./cart-img/icon-cancel.png" alt="icon" class="cancel">
+                                <img src="./cart-img/LED.png" alt="img">
+                            </div>
+                            <h5>LCD Monitor</h5>
+                        </div>
+                        <div class="row-items">
+                            $650
+                        </div>
+
+
+
+                        <div class="count row-items">
+                            <div class="counter-container">
+                                <p>01</p>
+                                <div class="arrow-icon">
+                                    <img src="./cart-img/Drop-Up-Small.png" alt="icon">
+                                    <img src="./cart-img/Drop-Down-Small.png" alt="icon">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row-items">
+                            $650
+                        </div>
+
+
+
+                    </div>
+
+
+                    <div class="row flex">
+                        <div class="monitor-div flex row-items">
+                            <div class="img-container ">
+                                <img src="./cart-img/icon-cancel.png" alt="icon" class="cancel">
+                                <img src="./cart-img/Gcontrol.png" alt="img">
+                            </div>
+                            <h5>H1 Gamepad</h5>
+                        </div>
+                        <div class="row-items">
+                            $550
+                        </div>
+
+
+
+                        <div class="count row-items">
+                            <div class="counter-container">
+                                <p>02</p>
+                                <div class="arrow-icon">
+                                    <img src="./cart-img/Drop-Up-Small.png" alt="icon">
+                                    <img src="./cart-img/Drop-Down-Small.png" alt="icon">
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="row-items">$1100</div>
+
+
+                    </div>
+
+                    <div class="row">
+                        <button class="btn">Return To Shop</button>
+                        <button class="btn">Update Cart</button>
+                    </div>
+
+                    <div class="receipt">
+                        <div class="coupon-container">
+                            <div class="coupon-section">
+                                <input type="text" placeholder="Coupon Code">
+                                <button>Apply Coupon</button>
+                            </div>
+                        </div>
+                        <div class="receipt-container">
+                            <div class="receipt-box">
+                                <h5>Cart Total</h5>
+                                <div class="subtotal col">
+                                    <p>Subtotal:</p>
+                                    <p>$1750</p>
+                                </div>
+                                <div class="shipping col">
+                                    <p>Shipping:</p>
+                                    <p>Free</p>
+                                </div>
+                                <div class="total col">
+                                    <p>Total:</p>
+                                    <p>$1750</p>
+                                </div>
+                                 <button class="receipt-btn">Procees to checkout</button>
+                            </div>
+                        </div>
+                       
+
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- footer html start  -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+
+
+                <div class="footer-col">
+                    <h3>Exclusive</h3>
+                    <p>Subscribe</p>
+                    <p>Get 10% off your first order</p>
+                    <div class="subscribe-box">
+                        <input type="email" placeholder="Enter your email">
+                        <button><i class="fa fa-paper-plane"></i></button>
+                    </div>
+                </div>
+
+
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <p>111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.</p>
+                    <p>exclusive@gmail.com</p>
+                    <p>+88015-88888-9999</p>
+                </div>
+
+
+                <div class="footer-col">
+                    <h3>Account</h3>
+                    <a href="#">My Account</a>
+                    <a href="#">Login / Register</a>
+                    <a href="#">Cart</a>
+                    <a href="#">Wishlist</a>
+                    <a href="#">Shop</a>
+                </div>
+
+
+                <div class="footer-col">
+                    <h3>Quick Link</h3>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms Of Use</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Contact</a>
+                </div>
+
+
+                <div class="footer-col" id="last-col">
+                    <h3>Download App</h3>
+                    <img src="./img/footer.png" alt="">
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © Copyright Rimel 2022. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <!-- footer html end  -->
+
+</body>
+
+</html>

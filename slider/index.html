@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            max-width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .slider {
+            width: 400px;
+            height: 300px;
+            position: relative;
+            border: solid;
+            overflow: hidden;
+        }
+
+        .slides {
+            width: 400px;
+            height: 300px;
+            position: absolute;
+            text-align: center;
+            font-size: 80px;
+            color: white;
+            background: gray;
+        }
+
+        button {
+            padding: 5px 10px;
+            margin-top: 5px;
+        }
+
+        .slides.active {
+            left: 0px;
+            opacity: 1;
+            transition: all 0.5s linear;
+        }
+
+        .slides.hide {
+            right: 400px;
+            opacity: 0;
+            transition: all 0.5s linear;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="slider">
+        <div class="slides active"><img src="../cart-img/Gcontrol.png" alt=""></div>
+        <div class="slides"><img src="../cart-img/LED.png" alt=""></div>
+        <div class="slides"><img src="../cart-img/icon-cancel.png" alt=""></div>
+    </div>
+    <div class="btn">
+        <button id="prev">prev</button>
+        <button id="next">next</button>
+
+    </div>
+    <script>
+        let slider = document.querySelector(".slider");
+        let slide = document.querySelectorAll(".slides");
+        let length = slide.length;
+        // console.log(length);
+        let currentslide = 0;
+        for (let i of slide) {
+            i.classList.add("hide");
+            i.classList.remove("active");
+
+        }
+
+        slide[currentslide].classList.add("active");
+        slide[currentslide].classList.remove("hide");
+
+        let prevbtn = document.querySelector("#prev");
+        let nextbtn = document.querySelector("#next");
+        // console.log(prevbtn,nextbtn);
+
+        prevbtn.addEventListener("click", prevfun);
+        nextbtn.addEventListener("click", nextfun);
+
+        function prevfun() {
+            if (currentslide > 0) {
+                currentslide--;
+                console.log(currentslide);
+
+            } else {
+                currentslide = length - 1;
+                console.log(currentslide);
+            }
+            console.log(currentslide);
+            addactive();
+        }
+
+        function nextfun() {
+            if (currentslide < length - 1) {
+                currentslide++;
+                console.log(currentslide);
+
+            } else {
+                currentslide = 0
+            }
+            addactive();
+
+        }
+
+        function addactive(index) {
+            for (let i of slide) {
+                if (i.classList.contains("active")) {
+                    i.classList.add("hide");
+                    i.classList.remove("active");
+                }
+            }
+
+            slide[currentslide].classList.remove("hide");
+            slide[currentslide].classList.add("active");
+        }
+
+
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,573 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 15px;
+}
+
+header {
+    max-width: 100vw;
+    border-bottom: 1px solid gainsboro;
+
+}
+
+.header {
+    max-width: 1170px;
+    /* height: 38px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: aquamarine; */
+    /* margin-top: 30px; */
+    padding: 30px 0px;
+    /* border-bottom: 1px solid black; */
+}
+
+.header h1 {
+    text-transform: capitalize;
+}
+
+.header nav {
+    max-width: 400px;
+    /* background-color: yellow; */
+}
+
+.header nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    text-transform: capitalize;
+}
+
+.header nav ul a {
+    display: block;
+    text-decoration: none;
+    color: black;
+}
+
+.header .right-nav {
+    gap: 15px;
+    /* background-color: firebrick; */
+    display: flex;
+
+}
+
+.header .right-nav .input-div {
+    width: 250px;
+    position: relative;
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ #user-icon{
+    font-size: 20px;
+    /* font-weight: 500; */
+   /* padding: 8px; */
+   justify-self: center;
+   align-self: center;
+}
+
+.header .menu {
+    display: none;
+}
+
+
+
+
+.header .right-nav .input-div input {
+    width: 250px;
+    height: 35px;
+    border: none;
+    padding-left: 30px;
+    /* text-align: center; */
+    background: #F5F5F5;
+    outline: none;
+
+
+}
+
+.header .right-nav .input-div input::placeholder {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    width: 153;
+    height: 18;
+    opacity: 0.5;
+
+    /* text-transform: capitalize; */
+
+}
+
+.header .right-nav .input-div img {
+    width: 32px;
+    height: 32px;
+    position: absolute;
+    right: 12px;
+    top: 0;
+}
+
+.header .right-nav img {
+    width: 32px;
+    height: 32px;
+}
+
+
+/* wishlist css start  */
+
+.wishlist-content {
+    max-width: 100%;
+    /* background-color: green; */
+    padding: auto 0px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.wishlist-content .top-bar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar .left-div {
+    max-width: 156px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.top-bar .left-div h5 {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.top-bar .left-div img {
+    max-width: 20px;
+    height: 40px;
+}
+
+.wishlist-content .top-bar button {
+    padding: 16px 45px;
+    background: transparent;
+    border: 1px solid #00000080;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+
+}
+
+.wishlist-content .card-container {
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 30px;
+    flex-wrap: wrap;
+    /* background-color: yellow; */
+}
+
+.card-container .card {
+    max-width: 270px;
+    width: 100%;
+    /* height: 322px; */
+    /* border: 1px solid black; */
+
+}
+
+.card-container .card .img {
+    max-width: 270px;
+    width: 100%;
+    border-radius: 4px;
+    background: #F5F5F5;
+
+    position: relative;
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.drop-price {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    max-width: 55px;
+    /* height: 26px; */
+    padding: 4px 12px;
+    background: #DB4444;
+
+    color: white;
+    border-radius: 4px;
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0%;
+
+}
+
+/* .img #trash{
+    max-width: 34px;
+    height: 34px;
+    background-color: white;
+    position: absolute;
+    top: 12px;
+    left: 224px;
+} */
+
+#second {
+    padding-bottom: 140px;
+}
+
+.img i {
+    position: absolute;
+    top: 12px;
+    left: 224px;
+    max-width: 34px;
+    /* height: 34px; */
+    background-color: white;
+    font: 12px;
+    padding: 8px 10px;
+    border-radius: 25px;
+}
+
+.card .add-to-card {
+    max-width: 270px;
+    /* height: 41px; */
+    background-color: black;
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 83px;
+
+    /* top: 209px; */
+
+
+}
+
+.card .add-to-card p {
+    max-width: 72px;
+    font-size: 12px;
+}
+
+.card .img img {
+    /* position: absolute; */
+    top: 15px;
+    left: 40px;
+    max-width: 190px;
+    padding: 15px 20px;
+    width: auto;
+    /* height: 180px; */
+}
+
+.detail {
+    /* max-width: 133px; */
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+    padding-top: 16px;
+}
+
+.detail p {
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: Medium;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #DB4444;
+}
+
+.detail h5 {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Medium;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+
+}
+
+.detail p span {
+    padding-left: 12px;
+    color: gray;
+    text-decoration: line-through;
+    font-weight: 500;
+}
+
+.detail .rating {
+    display: flex;
+    flex-direction: row;
+}
+
+.detail .rating p {
+    opacity: 50%;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 21px;
+    letter-spacing: 0%;
+    color: #000000;
+
+
+}
+
+.padding {
+    padding-top: 80px;
+}
+
+.img #new {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    max-width: 55px;
+    /* height: 26px; */
+    padding: 4px 12px;
+    background: #00FF66;
+    color: white;
+    border-radius: 4px;
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 18px;
+    text-transform: uppercase;
+}
+
+/* footer css  */
+
+footer {
+    max-width: 100vw;
+    /* height: 100vh; */
+    background-color: #000;
+    color: #fff;
+    padding: 50px 10%;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.footer-col p,
+.footer-col a {
+    font-size: 14px;
+    color: #bbb;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.footer-col a:hover {
+    color: #fff;
+}
+
+/* Subscribe Box */
+.subscribe-box {
+    display: flex;
+    margin-top: 10px;
+    position: relative;
+}
+
+.subscribe-box input {
+    padding: 10px;
+    border: 1.5px solid white;
+    border-radius: 5px;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    background: transparent;
+}
+
+.subscribe-box button {
+    background: #222;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: absolute;
+    right: 0;
+    background: transparent;
+}
+
+.subscribe-box button:hover {
+    background: #f02c2c;
+}
+
+/* Download app */
+.download-app img {
+    width: 120px;
+    margin: 5px 0;
+}
+
+/* Social icons */
+.social-icons {
+    display: flex;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #fff;
+    margin-right: 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #f02c2c;
+}
+
+/* Bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+@media only screen and (max-width:768px) {
+    .header .menu {
+        display: block;
+    }
+
+    .header .right-nav {
+        display: none;
+    }
+
+}
+
+@media only screen and (max-width:425px) {
+    .wishlist-content .top-bar button {
+        padding: 12px 16px;
+        background: transparent;
+        border: 1px solid #00000080;
+        font-family: Poppins;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+    }
+
+    .padding {
+        padding-top: 0px;
+    }
+
+    .card-container .card {
+        max-width: 182px;
+        width: 100%;
+    }
+
+    .card .img img {
+        max-width: 170px;
+        padding: 15px 20px;
+        width: auto;
+    }
+
+    .img i {
+        position: absolute;
+        top: 12px;
+        left: 135px;
+        max-width: 34px;
+        /* height: 34px; */
+        background-color: white;
+        font: 12px;
+        padding: 8px 8px;
+        border-radius: 25px;
+    }
+
+    .detail h5 {
+        font-family: Poppins;
+        font-weight: 700;
+        font-style: Medium;
+        font-size: 14px;
+        leading-trim: NONE;
+        line-height: 24px;
+        letter-spacing: 0%;
+    }
+
+    #second {
+        padding-bottom: 30px;
+    }
+
+
+    .card .add-to-card {
+        max-width: 249px;
+        /* height: 41px; */
+        background-color: black;
+        color: white;
+        text-align: center;
+        text-transform: capitalize;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 43px;
+
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+        gap: 20px;
+    }
+
+    footer {
+    max-width: 100vw;
+    /* height: 100vh; */
+    background-color: #000;
+    color: #fff;
+    padding: 50px 5%;
+}
+
+    .footer-container .footer-col {
+        width: 100%;
+    }
+}
